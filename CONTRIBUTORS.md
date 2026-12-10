@@ -166,3 +166,10 @@
 # - **Contribution:** Cloud & DevOps Foundation – Phase 2 Project
 # - **Date:** YYYY2026-10-DD24
 # - **One thing I learned:** I learnt Open source is important my career
+
+## Ifeoma Tejiri
+
+- **GitHub:** @ifeomatejiri
+- **Contribution:** Cloud & DevOps Foundation – Phase 2 Project
+- **Date:** 2026-12-10
+- **One thing I learned:** I learnt how to fork a repository, create an isolated feature branch, make a clean documentation contribution, and open a pull request for review using Git Flow.
